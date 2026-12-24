@@ -1,0 +1,28 @@
+--cpu Cortex-M0+
+"blinkld4\startup_stm32c031xx.o"
+"blinkld4\main.o"
+"blinkld4\gpio.o"
+"blinkld4\stm32c0xx_it.o"
+"blinkld4\stm32c0xx_hal_msp.o"
+"blinkld4\stm32c0xx_hal.o"
+"blinkld4\stm32c0xx_hal_cortex.o"
+"blinkld4\stm32c0xx_ll_rcc.o"
+"blinkld4\stm32c0xx_ll_utils.o"
+"blinkld4\stm32c0xx_ll_exti.o"
+"blinkld4\stm32c0xx_hal_rcc.o"
+"blinkld4\stm32c0xx_hal_rcc_ex.o"
+"blinkld4\stm32c0xx_hal_flash.o"
+"blinkld4\stm32c0xx_hal_flash_ex.o"
+"blinkld4\stm32c0xx_hal_gpio.o"
+"blinkld4\stm32c0xx_hal_dma.o"
+"blinkld4\stm32c0xx_hal_dma_ex.o"
+"blinkld4\stm32c0xx_hal_pwr.o"
+"blinkld4\stm32c0xx_hal_pwr_ex.o"
+"blinkld4\stm32c0xx_hal_exti.o"
+"blinkld4\stm32c0xx_hal_tim.o"
+"blinkld4\stm32c0xx_hal_tim_ex.o"
+"blinkld4\system_stm32c0xx.o"
+--strict --scatter "blinkLD4\blinkLD4.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "blinkLD4.map" -o blinkLD4\blinkLD4.axf
