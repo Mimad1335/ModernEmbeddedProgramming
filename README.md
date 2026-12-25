@@ -1,6 +1,6 @@
 ## Embedded Systems Demos (YouTube) (Deutsch und English Videos)
 
-> **Full Playlist (Unlisted):** [Watch all embedded programming demos](https://youtube.com/playlist?list=PLV-ubltSnarc&si=2kMjz6UWuJtY4T2x)
+> **Full Playlist (Unlisted):** [Alle Embedded-Programmierung-Demos schauen](https://youtube.com/playlist?list=PLV-ubltSnarc&si=2kMjz6UWuJtY4T2x)
 
 Technical walkthroughs demonstrating bare-metal C/C++, ARM assembly, register-level configuration, and hardware debugging in Keil µVision.
 
