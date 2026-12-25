@@ -2,8 +2,9 @@
 
 > **Full Playlist (Unlisted):** [Watch all embedded programming demos](https://youtube.com/playlist?list=PLV-ubltSnarc&si=2kMjz6UWuJtY4T2x)
 
-*Technical walkthroughs demonstrating bare-metal C/C++, ARM assembly, register-level configuration, and hardware debugging in Keil µVision.
-*Technische Anleitungen, die Bare-Metal-Programmierung in C/C++, ARM-Assembler, Konfiguration auf Registerebene sowie Hardware-Debugging in Keil µVision veranschaulichen.
+Technical walkthroughs demonstrating bare-metal C/C++, ARM assembly, register-level configuration, and hardware debugging in Keil µVision.
+
+Technische Anleitungen, die Bare-Metal-Programmierung in C/C++, ARM-Assembler, Konfiguration auf Registerebene sowie Hardware-Debugging in Keil µVision veranschaulichen.
 
 ### Featured Demo (auf Deutsch)
 
