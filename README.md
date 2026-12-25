@@ -1,4 +1,4 @@
-## Embedded Systems Demos (YouTube) (Deutsch und English Videos)
+## STM32C0 Embedded Systems Demos (YouTube) (Deutsch und English Videos)
 
 > **Full Playlist (Unlisted):** [Alle Embedded-Programmierung-Demos schauen](https://youtube.com/playlist?list=PLV-ubltSnarc&si=2kMjz6UWuJtY4T2x)
 
@@ -15,6 +15,6 @@ Technische Anleitungen, die Bare-Metal-Programmierung in C/C++, ARM-Assembler, K
 
 ### Alle Demos
 
-| Demo Video | Hardware / Tools | Key Concepts Shown | Duration |
-| :--- | :--- | :--- | :--- |
-| [LD4 blinken (Deutsch)](https://youtu.be/tHcQW7f2Zxk) | ARM Cortex-M, Keil µVision, STM32CubeMX | Bare-metal startup, memory-mapped registers, RCC, GPIO | 1:34:34 |
+| Demo Video | Ordner |Hardware / Tools | Key Concepts Shown | Duration |
+| :--- | :--- | :--- | :--- | :--- |
+| [LD4 blinken (Deutsch)](https://youtu.be/tHcQW7f2Zxk) | 04-blinkLD4| ARM Cortex-M, Keil µVision, STM32CubeMX | Bare-metal startup, memory-mapped registers, RCC, GPIO | 1:34:34 |
