@@ -17,4 +17,5 @@ Technische Anleitungen, die Bare-Metal-Programmierung in C/C++, ARM-Assembler, K
 
 | Demo Video | Ordner |Hardware / Tools | Key Concepts Shown | Duration |
 | :--- | :--- | :--- | :--- | :--- |
+| [Logic Analyzer (English)](https://youtu.be/ikkO5GXeyxU) | 05-LogicAnalyzer| ARM Cortex-M, Keil µVision, STM32CubeMX | Logic Analyzer, memory-mapped registers, RCC, GPIO | 48:50 |
 | [LD4 blinken (Deutsch)](https://youtu.be/tHcQW7f2Zxk) | 04-blinkLD4| ARM Cortex-M, Keil µVision, STM32CubeMX | Bare-metal startup, memory-mapped registers, RCC, GPIO | 1:34:34 |
